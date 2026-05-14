@@ -1,0 +1,21 @@
+CLI program manual.
+
+#Passed on the beginning of the command;
+    --Main services:
+        -mk (Make): Creates an account instance with attributes "email" and "password".
+            Command format:
+            mk {username} {email} {password}
+
+        -updt (Update): Updates an account attribute with the exception of the "username".
+            Command format:
+            updt {username} {attribute} {new value assigned}
+
+        -vw (View): Enables the users to view certain attributes of an account.
+            Command format:
+            vw {username} {attribute}
+            -extra capability: A list of all the account usernames can be called by typing:
+             vw accounts
+
+        -dlt (delete): Deletes an account.
+            Command format:
+            dlt {username}
